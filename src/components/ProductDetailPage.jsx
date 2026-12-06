@@ -225,6 +225,49 @@ export default function ProductDetailPage({
           </div>
         </div>
 
+        {/* Dedicated Actual Factory Unit Section (Before FAQ) */}
+        {product.realUnit && (
+          <div className="pdp-real-unit-wrap">
+            <div className="pdp-real-unit-grid">
+              <div className="sig-photo-frame pdp-real-media">
+                <img
+                  src={product.realUnit.image}
+                  alt={`${product.name} — ${product.realUnit.title}`}
+                  className="sig-photo"
+                />
+              </div>
+
+              <div>
+                <div className="sig-eyebrow" style={{ marginBottom: 12 }}>
+                  <span className="eyebrow-rule" aria-hidden="true" />
+                  <span>{product.realUnit.eyebrow}</span>
+                </div>
+                <h2 className="pdp-title" style={{ fontSize: '2.2rem', marginBottom: 16 }}>
+                  {product.realUnit.title}
+                </h2>
+                <p className="pdp-lead" style={{ marginBottom: 14 }}>
+                  {product.realUnit.description}
+                </p>
+                {product.realUnit.extraDescription && (
+                  <p className="pdp-lead" style={{ marginBottom: 22 }}>
+                    {product.realUnit.extraDescription}
+                  </p>
+                )}
+                {product.realUnit.points && (
+                  <ul className="srv-deliverables">
+                    {product.realUnit.points.map((pt) => (
+                      <li key={pt}>
+                        <Check size={14} color="#C56648" style={{ flexShrink: 0, marginTop: 3 }} />
+                        <span>{pt}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            </div>
+          </div>
+        )}
+
         {/* Product-Specific FAQ */}
         <div className="pdp-faq-wrap">
           <div className="faq-layout">

@@ -87,6 +87,21 @@ export const EQUIPMENT_LIST = [
       '/images/bk-01-4.jpg',
       '/images/bk-01-5.jpg',
     ],
+    realUnit: {
+      image: '/images/bk-01-real.webp',
+      eyebrow: 'ACTUAL FACTORY UNIT',
+      title: 'Built at Our Balanagar, Hyderabad Facility',
+      description:
+        'Photographed directly on our factory floor prior to dispatch—this Triple Deck Oven is fabricated using heavy-gauge brushed stainless steel engineered for continuous high-volume commercial baking.',
+      extraDescription:
+        'Every deck is wired and tested independently for uniform heat retention, accurate rotary thermostat control, and smooth door balance before being protective-wrapped on industrial caster wheels for site delivery.',
+      points: [
+        'Heavy-gauge brushed stainless-steel outer cladding',
+        'Twin tempered glass viewing windows on each baking deck',
+        'Independent deck rotary thermostats, timers & power switches',
+        'Tested at our Balanagar unit and dispatched with protective wrap',
+      ],
+    },
   },
   { id: 'bk-02', name: 'Double Deck Oven', category: 'bakery', power: 'Electrical / Gas', spec: 'Heavy-duty insulated baking chambers' },
   { id: 'bk-03', name: 'Single Deck Oven', category: 'bakery', power: 'Electrical / Gas', spec: 'Compact precision deck baking' },
