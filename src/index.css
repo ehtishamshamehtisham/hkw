@@ -4,7 +4,7 @@
   --teal-deep: #0D2D2B;
   --terracotta: #C56648;
   --terracotta-hover: #B1563A;
-  --porcelain: #F2EDE3;
+  --porcelain: #FFFFFF;
   --ink: #272B29;
   --stone: #B8B6AA;
   --white: #FFFFFF;
@@ -1586,11 +1586,11 @@ select {
    04 / SIGNATURE EQUIPMENT — EDITORIAL LUXURY (1440px FIRST)
    ========================================================= */
 .sig-section {
-  background-color: #F2EDE3;
+  background-color: #FFFFFF;
   color: #272B29;
   padding: 120px 0 112px;
   font-family: 'Manrope', var(--font-sans);
-  border-top: 1px solid rgba(39, 43, 41, 0.12);
+  border-top: 1px solid rgba(39, 43, 41, 0.1);
 }
 
 .sig-container {
@@ -4354,4 +4354,21 @@ body {
     grid-template-columns: 1fr;
     gap: 28px;
   }
+}
+
+
+/* Pure White (#FFFFFF) Light Surfaces Override */
+.section-porcelain,
+.sig-section,
+.cat-controls,
+.consult-brief-card,
+.chat-panel,
+.chat-quick-row {
+  background-color: #FFFFFF;
+}
+
+.review-card,
+.founder-credentials,
+.privacy-block {
+  background-color: #FAFAFA;
 }

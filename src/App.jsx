@@ -264,7 +264,7 @@ export default function App() {
             aria-hidden="true"
             style={{ backgroundColor: 'var(--teal)' }}
           >
-            <path d="M0,12 C360,52 1080,0 1440,34 L1440,52 L0,52 Z" fill="#F2EDE3" />
+            <path d="M0,12 C360,52 1080,0 1440,34 L1440,52 L0,52 Z" fill="#FFFFFF" />
           </svg>
 
           {/* 03 Signature Equipment (6 flagship models) */}
@@ -300,7 +300,7 @@ export default function App() {
             aria-hidden="true"
             style={{ backgroundColor: 'var(--teal)' }}
           >
-            <path d="M0,12 C360,52 1080,0 1440,34 L1440,52 L0,52 Z" fill="#F2EDE3" />
+            <path d="M0,12 C360,52 1080,0 1440,34 L1440,52 L0,52 Z" fill="#FFFFFF" />
           </svg>
 
           {/* 05 Brand Introduction (About) */}
